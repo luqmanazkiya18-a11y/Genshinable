@@ -2,7 +2,7 @@
    PORTOFOLIO LUQMAN — TEYVAT EDITION (FINAL ANTI-STUCK)
    ========================================================= */
 
-const GROQ_API_KEY = "MASUKKAN_API_KEY_GROQ_KAMU_DI_SINI";
+const GROQ_API_KEY = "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";
 const GROQ_MODEL = "llama-3.3-70b-versatile";
 const GROQ_URL = "https://api.groq.com/openai/v1/chat/completions";
 
